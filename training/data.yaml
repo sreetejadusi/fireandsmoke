@@ -1,0 +1,6 @@
+train: ../data/indoor-fire-smoke/train/images
+val: ../data/indoor-fire-smoke/valid/images
+test: ../data/indoor-fire-smoke/test/images
+
+nc: 2
+names: ['fire', 'smoke']
